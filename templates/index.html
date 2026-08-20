@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PhishGuard | Phishing Detection</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">
+        🛡️ PhishGuard
+    </div>
+
+    <nav>
+        <a href="#url-scanner">URL Scanner</a>
+        <a href="#email-scanner">Email Scanner</a>
+    </nav>
+</header>
+
+
+<main>
+
+<section class="hero">
+
+    <div class="badge">
+        🛡️ CYBER SECURITY PROTECTION
+    </div>
+
+    <h1>
+        Detect Phishing
+        <span>Before You Click</span>
+    </h1>
+
+    <p>
+        Check suspicious links and emails for common phishing indicators
+        before sharing your password, OTP or personal information.
+    </p>
+
+</section>
+
+
+<section class="scanner-card" id="url-scanner">
+
+    <div class="section-title">
+        <span>🔗</span>
+        <div>
+            <h2>URL Security Scanner</h2>
+            <p>Paste a suspicious link below.</p>
+        </div>
+    </div>
+
+    <div class="input-row">
+        <input
+            id="urlInput"
+            type="text"
+            placeholder="https://example.com/login"
+        >
+
+        <button id="scanUrlBtn">
+            🔍 Check URL
+        </button>
+    </div>
+
+    <div id="urlLoading" class="loading hidden">
+        Analyzing URL...
+    </div>
+
+    <div id="urlResult"></div>
+
+</section>
+
+
+<section class="scanner-card" id="email-scanner">
+
+    <div class="section-title">
+        <span>📧</span>
+        <div>
+            <h2>Email Phishing Scanner</h2>
+            <p>Paste suspicious email content below.</p>
+        </div>
+    </div>
+
+    <textarea
+        id="emailInput"
+        placeholder="Paste suspicious email/message here..."
+    ></textarea>
+
+    <button id="scanEmailBtn">
+        📧 Analyze Email
+    </button>
+
+    <div id="emailLoading" class="loading hidden">
+        Analyzing email...
+    </div>
+
+    <div id="emailResult"></div>
+
+</section>
+
+
+<section class="features">
+
+    <div class="feature">
+        <div>🔍</div>
+        <h3>URL Analysis</h3>
+        <p>Detect suspicious URL patterns and phishing indicators.</p>
+    </div>
+
+    <div class="feature">
+        <div>📧</div>
+        <h3>Email Analysis</h3>
+        <p>Analyze suspicious phrases, links and social-engineering signals.</p>
+    </div>
+
+    <div class="feature">
+        <div>⚠️</div>
+        <h3>Risk Score</h3>
+        <p>Get a simple 0–100 risk score and explanation.</p>
+    </div>
+
+</section>
+
+</main>
+
+
+<footer>
+    <p>PhishGuard © 2026 | Cybersecurity Awareness Project</p>
+</footer>
+
+
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+</body>
+</html>
